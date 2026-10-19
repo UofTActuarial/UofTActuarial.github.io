@@ -43,15 +43,16 @@ social: # uncomment the social link sections you are providing
 #- icon: user-graduate
 #  icon_pack: fas
 #  link: 
-# - icon: github
-#   icon_pack: fab
-#   link: <replace with github page>
-#- icon: university
-#  icon_pack: fas
-#  link: 
-#- icon: linkedin
-#  icon_pack: fab
-#  link: 
+-  icon: github
+   icon_pack: fab
+   link: https://alanaguo.github.io/
+-  icon: university
+   icon_pack: fas
+   link: https://www.statistics.utoronto.ca/people/directories/graduate-students/yuxuan-guo
+-  icon: linkedin
+   icon_pack: fab
+   link: https://www.linkedin.com/in/yuxuan-guo-803908280
+
 
 # Organizational groups that you belong to
 user_groups: # Uncomment your corresponding group.
@@ -60,6 +61,6 @@ user_groups: # Uncomment your corresponding group.
 # - Former Graduate Students
 ---
 
- 
+Yuxuan Guo is a first-year PhD student in the Department of Statistical Sciences, working under the supervision of Prof. Christopher Blier-Wong and Prof. Andrei Badescu. She completed a master's degree and a Bachelor's degree both at Wuhan University. Her main research interest lies in P&C insurance studies, specifically the predictive analytics and risk assessment of extreme weather events.
 
 Email:  alana [dot] guo [at] mail [dot] utoronto [dot] ca
