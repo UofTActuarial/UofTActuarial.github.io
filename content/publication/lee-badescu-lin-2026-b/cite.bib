@@ -1,0 +1,25 @@
+@misc{lee_badescu_lin_2026b,
+  title         = {{Trigger-Blind Collision Identification from Routine Vehicle Telematics Using Kinematic and Post-Trip Evidence}},
+  author        = {Lee, Jongtaek and Badescu, Andrei L. and Lin, X. Sheldon},
+  year          = {2026},
+  month         = {December},
+  doi           = {10.48550/arXiv.2612.10073},
+  url           = {https://arxiv.org/abs/2612.10073v1},
+  eprint        = {2612.10073},
+  archivePrefix = {arXiv},
+  primaryClass  = {stat.AP},
+  note          = {Preprint},
+  abstract      = {The fleet vehicles studied here retain routine Global Positioning System records across trips.
+              Separately, a threshold crossing in the onboard accelerometer signal, called a trigger, prompts the device to save a short high-frequency recording for collision assessment.
+              A review limited to these recordings misses collisions on trips with no recorded trigger, even though their trip records remain available.
+              We therefore propose a retrospective, trigger-blind framework that scans each trip using speed and acceleration derived from those records.
+              Boosted multiple-instance learning produces local kinematic evidence scores from trip-level labels without collision-time annotations.
+              Maximum pooling summarizes trip-level evidence and estimates the collision time.
+              A ridge-logistic classifier combines kinematic evidence with subsequent vehicle activity relative to the preceding 90 days.
+              In 30 train-holdout splits of 4,400 trigger-selected trips, the proposed framework achieves mean sensitivity of 80.01\% and precision of 77.84\%.
+              The estimated collision time falls within 60 seconds of the reference trigger time for 89.8\% of collision-positive holdout trips.
+              In a separate claim-based dataset, 76 of 118 collisions lack recorded triggers, limiting the maximum sensitivity of a trigger-required approach to 35.6\% in this sample.
+              Under an 80\% training sensitivity floor, mean holdout sensitivity is 94.58\% for triggered and 71.04\% for untriggered collisions, with an overall precision of 13.17\%.
+              These results demonstrate broader collision assessment while highlighting the need to improve the identification of minor collisions and control false positives.
+              More complete collision-trip linkage and collision-time localization can support fleet safety and road-network crash analysis.}
+}
