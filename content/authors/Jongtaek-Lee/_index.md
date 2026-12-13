@@ -26,8 +26,8 @@ organizations:
 
 interests:
 - Actuarial Science
-- Data Science
-- Mathematical Finance # or specific fields
+- Telematics-based risk assessment # or specific fields
+- Collision Identification
 
 department:
 - Department of Statistical Sciences
@@ -62,6 +62,6 @@ user_groups: # Uncomment your corresponding group.
 # - Former Graduate Students
 ---
 
-Jongtaek Lee is a fourth-year PhD candidate in the Department of Statistical Sciences at the University of Toronto. His supervisors are Dr. Sheldon Lin and Dr. Andrei Badescu. His primary research interests lie in telematics-based risk modeling in actuarial science, particularly in developing trip- and driver-level risk assessment methods for automobile insurance using driving behavior data. Prior to joining the University of Toronto, he completed a dual master’s degree program in actuarial science and data science at Georgia State University, US. He also pursued his bachelor’s degree in statistics & actuarial science at Soongsil University, Korea. In terms of professional qualifications, he holds a Fellowship of the Institute of Actuaries of Korea (FIAK) and Associate of the Society of Actuaries (ASA).
+Jongtaek Lee is a PhD candidate in the Department of Statistical Sciences at the University of Toronto, supervised by Professors Sheldon Lin and Andrei Badescu. His research focuses on statistical learning and actuarial risk modeling using vehicle telematics. In particular, he develops methods for identifying abnormal driving patterns, estimating driving risk, and identifying collisions from vehicle movement data. His research aims to improve telematics-based automobile insurance pricing and driving safety. He holds dual master's degrees in actuarial science and data science from Georgia State University and a bachelor's degree in statistics and actuarial science from Soongsil University. He is a Fellow of the Institute of Actuaries of Korea (FIAK) and an Associate of the Society of Actuaries (ASA).
 
 Email: jongtaek [dot] lee [at] mail [dot] utoronto [dot] ca
