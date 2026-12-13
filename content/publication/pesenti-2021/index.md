@@ -1,35 +1,33 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
 title: Reverse Sensitivity Analysis for Risk Modelling
-subtitle: ''
-summary: ''
+
+# Authors
+# A YAML list of author names
+# If you created a profile for a user (e.g. the default `admin` user at `content/authors/admin/`), 
+# write the username (folder name) here, and it will be replaced with their full name and linked to their profile.
 authors:
-- "Silvana Pesenti"
-tags: []
-categories: []
-date: '2022-07-18'
-lastmod: '2026-10-13'
-featured: false
-draft: false
+- Silvana M. Pesenti
 
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
+# Author notes (such as 'Equal Contribution')
+# A YAML list of notes for each author in the above `authors` list
+author_notes: []
 
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
-projects: []
-publishDate: '2025-05-26T20:03:39.747607Z'
+date: '2022-01-01'
+
+# Date to publish webpage (NOT necessarily Bibtex publication's date).
+publishDate: '2026-12-13T19:46:11.383700Z'
+
+# Publication type.
+# A single CSL publication type but formatted as a YAML list (for Hugo requirements).
 publication_types:
-- '2'
+- article-journal
+
+# Publication name and optional abbreviated publication name.
+publication: '*Risks*'
+publication_short: ''
+
+doi: 10.3390/risks10070141
+
 abstract: We consider the problem where a modeller conducts sensitivity analysis of
   a model consisting of random input factors, a corresponding random output of interest,
   and a baseline probability measure. The modeller seeks to understand how the model
@@ -39,16 +37,52 @@ abstract: We consider the problem where a modeller conducts sensitivity analysis
   Wasserstein distance to the baseline output’s distribution and satisfies the stress.
   We further derive the stressed model, including the stressed distribution of the
   inputs, which can be calculated in a numerically efficient way from a set of baseline
-  Monte Carlo samples and which is implemented in the `R` package `SWIM` on `CRAN`. The
+  Monte Carlo samples and which is implemented in the R package SWIM on CRAN. The
   proposed reverse sensitivity analysis framework is model-free and allows for stresses
   on the output such as (a) the mean and variance, (b) any distortion risk measure
   including the Value-at-Risk and Expected-Shortfall, and (c) expected utility type
   constraints, thus making the reverse sensitivity analysis framework suitable for
   risk models.
-publication: '*Risks*'
+
+# Summary. An optional shortened abstract.
+summary: ''
+
+tags: []
+
+# Display this page in a list of Featured pages?
+featured: false
+
+# Links
+url_pdf: ''
+url_code: ''
+url_dataset: ''
+url_poster: ''
+url_project: ''
+url_slides: ''
+url_source: ''
+url_video: ''
+
+# Custom links (uncomment lines below)
+# links:
+# - name: Custom Link
+#   url: http://example.org
+
+# Publication image
+# Add an image named `featured.jpg/png` to your page's folder then add a caption below.
+image:
+  caption: ''
+  focal_point: ''
+  preview_only: false
+
+# Associated Projects (optional).
+#   Associate this publication with one or more of your projects.
+#   Simply enter your project's folder or file name without extension.
+#   E.g. `projects: ['internal-project']` links to `content/project/internal-project/index.md`.
+#   Otherwise, set `projects: []`.
+projects: []
 links:
 - name: URL
   url: https://doi.org/10.3390/risks10070141
-doi: 10.3390/risks10070141
-url_pdf: https://www.mdpi.com/2227-9091/10/7/141/pdf
 ---
+
+Add the **full text** or **supplementary notes** for the publication here using Markdown formatting.

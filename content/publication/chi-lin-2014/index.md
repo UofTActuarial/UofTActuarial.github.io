@@ -1,36 +1,34 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
 title: 'Optimal reinsurance with limited ceded risk: A stochastic dominance approach'
-subtitle: ''
-summary: ''
+
+# Authors
+# A YAML list of author names
+# If you created a profile for a user (e.g. the default `admin` user at `content/authors/admin/`), 
+# write the username (folder name) here, and it will be replaced with their full name and linked to their profile.
 authors:
-- "Yichun Chi"
-- "Sheldon Lin"
-tags: []
-categories: []
+- Yichun Chi
+- X. Sheldon Lin
+
+# Author notes (such as 'Equal Contribution')
+# A YAML list of notes for each author in the above `authors` list
+author_notes: []
+
 date: '2014-01-01'
-lastmod: '2026-10-13'
-featured: false
-draft: false
 
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
+# Date to publish webpage (NOT necessarily Bibtex publication's date).
+publishDate: '2026-12-13T19:46:11.471323Z'
 
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
-projects: []
-publishDate: '2025-05-26T20:03:50.288954Z'
+# Publication type.
+# A single CSL publication type but formatted as a YAML list (for Hugo requirements).
 publication_types:
-- '2'
+- article-journal
+
+# Publication name and optional abbreviated publication name.
+publication: '*ASTIN Bulletin*'
+publication_short: ''
+
+doi: 10.1017/asb.2013.28
+
 abstract: An optimal reinsurance problem from the perspective of an insurer is studied
   in this paper, where an upper limit is imposed on a reinsurer's expected loss over
   a prescribed level. In order to reduce the moral hazard, we assume that both the
@@ -50,10 +48,47 @@ abstract: An optimal reinsurance problem from the perspective of an insurer is s
   of minimizing the risk-adjusted value of the insurer's liability where the liability
   valuation is carried out using the cost-of-capital approach based on the conditional
   value at risk.
-publication: '*ASTIN Bulletin*'
-doi: 10.1017/asb.2013.28
+
+# Summary. An optional shortened abstract.
+summary: ''
+
+tags: []
+
+# Display this page in a list of Featured pages?
+featured: false
+
+# Links
+url_pdf: ''
+url_code: ''
+url_dataset: ''
+url_poster: ''
+url_project: ''
+url_slides: ''
+url_source: ''
+url_video: ''
+
+# Custom links (uncomment lines below)
+# links:
+# - name: Custom Link
+#   url: http://example.org
+
+# Publication image
+# Add an image named `featured.jpg/png` to your page's folder then add a caption below.
+image:
+  caption: ''
+  focal_point: ''
+  preview_only: false
+
+# Associated Projects (optional).
+#   Associate this publication with one or more of your projects.
+#   Simply enter your project's folder or file name without extension.
+#   E.g. `projects: ['internal-project']` links to `content/project/internal-project/index.md`.
+#   Otherwise, set `projects: []`.
+projects: []
 links:
 - name: URL
-  url: https://www.cambridge.org/core/product/identifier/S0515036113000287/type/journal_article
-url_pdf: 'https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0515036113000287'
+  url: 
+    https://www.cambridge.org/core/product/identifier/S0515036113000287/type/journal_article
 ---
+
+Add the **full text** or **supplementary notes** for the publication here using Markdown formatting.
